@@ -1,13 +1,13 @@
 {
-  "originHash" : "52ad8d87e5bcca27aa6a80ea7a9b4adc24be9ff19ebd714c72d6fe58d8eaeb50",
+  "originHash" : "6c8203992523a83f3f5c71d35803c00161369ef3ea0914c823f1066ef5f91fa7",
   "pins" : [
     {
       "identity" : "crumpet",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/octavore/crumpet",
       "state" : {
-        "branch" : "main",
-        "revision" : "c19db0d4e50a79afce25a2740814d21e2c4bd088"
+        "revision" : "832e9dca984bd604deee19cae062f04bbcc0bd31",
+        "version" : "0.4.2"
       }
     },
     {
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/octavore/sunshine",
       "state" : {
-        "branch" : "main",
-        "revision" : "7c5025af95e600c16020f603a471edf69fa7e061"
+        "revision" : "02a1a1bd5c853b4aba3ef5c48b604538a48dab9c",
+        "version" : "0.4.1"
       }
     },
     {
@@ -58,10 +58,10 @@
     {
       "identity" : "tree-sitter-markdown",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/tree-sitter-grammars/tree-sitter-markdown",
+      "location" : "https://github.com/octavore/tree-sitter-markdown",
       "state" : {
-        "revision" : "f969cd3ae3f9fbd4e43205431d0ae286014c05b5",
-        "version" : "0.5.3"
+        "revision" : "1aa6196e273518cf3d0fb582b0dab0c8a2ca4064",
+        "version" : "0.5.4-crumpet.1"
       }
     },
     {

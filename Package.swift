@@ -5,8 +5,8 @@ let package = Package(
     name: "floats",
     platforms: [.macOS(.v15)],
     dependencies: [
-        .package(url: "https://github.com/octavore/crumpet", branch: "main"),
-        .package(url: "https://github.com/octavore/sunshine", branch: "main"),
+        .package(url: "https://github.com/octavore/crumpet", from: "0.4.2"),
+        .package(url: "https://github.com/octavore/sunshine", from: "0.4.1"),
     ],
     targets: [
         .executableTarget(
